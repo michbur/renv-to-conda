@@ -1,0 +1,11 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+y1|stem|8b42aedb5be0690c|6a7418e81c249c10|2c530c1562a7fbd1|-106371493||t20433.6026737632s|s50b|50|rds|local|vector|||0.001||
+y2|stem|8b42aedb5be0690c|6a7418e81c249c10|2c530c1562a7fbd1|-1497266925||t20433.6026739798s|s50b|50|rds|local|vector|||0||
+z|stem|20fe5694a2cfc5c0|c48b6328a9af9305|6e400606bb960e5c|-709415572||t20433.6026741974s|s51b|51|rds|local|vector|||0||
+dat|stem|b09df23c92ec3748|d5c7119a75353225|b2d1c549e2d0ddd2|963459267||t20433.6086409182s|s2651b|2651|rds|local|vector|||0.001||
+model|stem|2ee21557e77f74e9|06b84ea525ebce58|c2d44e80b35d358f|808688450||t20433.6086412892s|s35090b|35090|rds|local|vector|||0.009||
+predictions|stem|701ac922545ff807|a81a7b24d8010e99|6400101a1b11a9c8|995750475||t20433.6099348925s|s252b|252|rds|local|vector|||0.005||
+train_model|function|1cb4dfdf43a24613
+.Random.seed|object|a4f689790f257d0d
+predict_model|function|188e1f39d2612bfc
+process_data|function|c33889ec404d3e07
